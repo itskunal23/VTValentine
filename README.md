@@ -1,6 +1,6 @@
 # VTValentine
 
-A small static site (April 2023 era) for matching Virginia Tech students for Valentine's Day. A landing page ("Wya") links to a short survey page.
+A small static site with a landing page ("Wya") and a short survey page, apparently a Virginia Tech matchmaking idea.
 
 > **Status: archived experiment.** Static HTML and CSS only; there is no backend, so nothing is stored.
 
